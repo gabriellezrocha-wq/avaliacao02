@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <h1>BEM VINDO AO QUIZ DE OBLITUS LIMBO!</h1>
+
+    <form action="{% url 'correcao' %}" method="post">
+
+        {% csrf_token %}
+
+        Seu nome:
+        <input type="text" name="nome" placeholder="Digite seu nome:">
+
+        <br>
+
+        pergunta 1:
+        <input type="radio" name="pergunta1" value="respostas1"> resposta1
+        <input type="radio" name="pergunta1" value="respostas2"> resposta2
+        <input type="radio" name="pergunta1" value="respostas3"> resposta3
+
+        <br>
+
+        pergunta 2:
+        <input type="radio" name="pergunta2" value="respostas1"> resposta1
+        <input type="radio" name="pergunta2" value="respostas2"> resposta2
+        <input type="radio" name="pergunta2" value="respostas3"> resposta3
+
+        <br>
+        
+        pergunta 3:
+        <input type="radio" name="pergunta3" value="respostas1"> resposta1
+        <input type="radio" name="pergunta3" value="respostas2"> resposta2
+        <input type="radio" name="pergunta3" value="respostas3"> resposta3
+
+        <br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+</body>
+</html>
